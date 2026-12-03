@@ -1,5 +1,7 @@
 # PlayerAnimatronics (Paper plugin)
 
+Player-recorded Animatronics for theme-park Minecraft servers/maps. Pure Paper AP (no Fabric, no NMS, no packet library, no plugin dependents)
+
 Record yourself, then watch a mannequin animatronic act it out: walking, looking around, sneaking,
 punching/swinging, and the items you hold or wear. Fully usable from **command blocks** and the console.
 
