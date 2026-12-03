@@ -1,0 +1,6 @@
+countdown-seconds: 3     # delay between /pa record and recording actually starting
+max-seconds: 120         # recordings auto-stop (and save) at this length
+max-playbacks: 10        # mannequins performing at the same time
+max-speed: 4.0           # highest playback speed multiplier
+position-smoothing: true # cubic interpolation between recorded ticks (matters at speeds other than 1x)
+rotation-smoothing: 0.65 # 1.0 = snap exactly to the recording, lower = smoother/laggier turns (0.05 - 1.0)

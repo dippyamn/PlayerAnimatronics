@@ -1,0 +1,15 @@
+name: PlayerAnimatronics
+version: ${version}
+main: dev.playeranimatronics.PlayerAnimatronicsPlugin
+api-version: '26.3'
+description: Record a player's performance and replay it with a mannequin animatronic
+commands:
+  playeranimatronics:
+    description: Record and replay player animatronics (works from command blocks and console)
+    usage: ""
+    aliases: [animatronic, pa, performer]
+    permission: playeranimatronics.use
+permissions:
+  playeranimatronics.use:
+    description: Record and replay animatronics
+    default: op
