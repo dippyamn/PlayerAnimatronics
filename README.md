@@ -7,10 +7,6 @@ punching/swinging, and the items you hold or wear. Fully usable from **command b
 
 (Formerly "Performer". Recordings in `plugins/Performer/recordings/` are copied over automatically on first start.)
 
-## Build
-    gradle build          # jar -> build/libs/PlayerAnimatronics-1.2.0.jar
-(needs JDK 25; if `26.3.build.+` doesn't resolve, pin the exact paper-api build in build.gradle.kts)
-
 ## Commands
 `/playeranimatronics`, aliases `/animatronic`, `/pa`, `/performer`. Permission `playeranimatronics.use` (op by default;
 command blocks and console always work).
