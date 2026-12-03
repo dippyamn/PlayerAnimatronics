@@ -1,4 +1,4 @@
-# PlayerAnimatronics (Paper 26.3, Java 25)
+# PlayerAnimatronics (Paper plugin)
 
 Record yourself, then watch a mannequin animatronic act it out: walking, looking around, sneaking,
 punching/swinging, and the items you hold or wear. Fully usable from **command blocks** and the console.
